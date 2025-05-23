@@ -32,7 +32,6 @@ frontend/.eslintcache
 frontend/.vite-inspect/
 
 # IDE specific
-.vscode/
 .idea/
 *.suo
 *.user
@@ -50,9 +49,6 @@ logs/
 *.log.*
 
 # Environment files
-.env
-.env.development
-.env.production
 # Keep .env.example or similar if you have one for template purposes
 # .env.example
 
@@ -66,3 +62,5 @@ Show-DirectoryTree.ps1
 # If you have specific large files or data that shouldn't be in git
 # data/
 # assets_large/ 
+config.bat
+node_modules
